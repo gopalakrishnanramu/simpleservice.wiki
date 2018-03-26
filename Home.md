@@ -8,18 +8,19 @@ To set up the server details:
 PORT:
 - Set APP_PORT environment setting
 
-Services supported:
-Home:
+> Services supported:
+
+1.Home:
 `http://localhost:3000/`
 - Methods
 GET
 
-Healthcheck:
+2.Healthcheck:
 `http://localhost:3000/healthcheck`
 - Methods
 GET
 
-Service:
+3.Service:
 `http://localhost:3000/service`
 - Methods
 GET
